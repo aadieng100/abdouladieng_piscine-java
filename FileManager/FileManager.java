@@ -10,6 +10,7 @@ public class FileManager {
             writer.write(content);
         }
     }
+
     public static String getContentFile(String fileName) throws IOException {
         StringBuilder content = new StringBuilder();
         try(BufferedReader reader = Files.newBufferedReader(Paths.get(fileName))) {
@@ -20,6 +21,7 @@ public class FileManager {
         }
         return content.toString();
     }
+    
     public static void deleteFile(String fileName) {
         try {
             Files.deleteIfExists(Paths.get(fileName));
