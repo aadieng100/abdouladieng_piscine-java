@@ -1,5 +1,3 @@
-package FileManager;
-
 import java.io.*;
 import java.nio.file.Files;
 import java.nio.file.Paths;
@@ -21,7 +19,7 @@ public class FileManager {
         }
         return content.toString();
     }
-    
+
     public static void deleteFile(String fileName) {
         try {
             Files.deleteIfExists(Paths.get(fileName));
