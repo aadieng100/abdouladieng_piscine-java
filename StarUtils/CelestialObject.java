@@ -68,7 +68,7 @@ public class CelestialObject {
 
     public boolean equals(CelestialObject obj) {
         if (obj == null) {return false;}
-        return Objects.equals(this.name, obj.name) && this.x == obj.x && this.y == obj.y && this.z == obj.z ;
+        return Objects.equals(this.name, obj.name) && Objects.equals(this.x, obj.x) && this.y == obj.y && this.z == obj.z ;
     }
 
     public int hashCode() {
