@@ -2,11 +2,10 @@
 import java.util.Objects;
 
 public class CelestialObject {
-    public double x;
-    public double y;
-    public double z;
-    public String name;
-
+    private double x;
+    private double y;
+    private double z;
+    private String name;
 
     public static double KM_IN_ONE_AU = 150_000_000;
 
@@ -60,13 +59,18 @@ public class CelestialObject {
     }
 
     public String toString() {
-        String s = String.format("%s is positioned at (%.3f, %.3f, %.3f)", this.name, this.x, this.y, this.z);
+        String s = String.format("%s is positioned at (%.3f, %.3f, %.3f)", name, x, y, z);
         return s;
     }
 
-    public boolean equals(CelestialObject obj) {
-        if (obj == null) {return false;}
-        return Objects.equals(this.name, obj.name) && this.x == obj.x && this.y == obj.y && this.z == obj.z ;
+    public boolean equals(Object obj) {
+        if (this == obj) return true;
+        if (obj == null || getClass() != obj.getClass()) return false;
+        CelestialObject that = (CelestialObject) obj;
+        return Double.compare(that.x, x) == 0 &&
+                Double.compare(that.y, y) == 0 &&
+                Double.compare(that.z, z) == 0 &&
+                Objects.equals(name, that.name);
     }
 
     public int hashCode() {
