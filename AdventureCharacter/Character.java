@@ -1,8 +1,8 @@
 public class Character {
-    public final int maxHealth;
-    public final String name;
+    private final int maxHealth;
+    private final String name;
 
-    public int currentHealth;
+    private int currentHealth;
 
     public Character(String name, int maxHealth) {
         this.name = name;
@@ -35,5 +35,5 @@ public class Character {
     public void attack(Character c) {
         c.takeDamage(9);
     }
-    
+
 }
