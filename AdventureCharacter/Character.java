@@ -35,4 +35,5 @@ public class Character {
     public void attack(Character c) {
         c.takeDamage(9);
     }
+    
 }
