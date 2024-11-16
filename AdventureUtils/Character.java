@@ -1,4 +1,4 @@
-package AdventureUtils;
+// package AdventureUtils;
 
 import java.util.List;
 import java.util.ArrayList;
@@ -6,7 +6,6 @@ import java.util.ArrayList;
 public class Character {
     private final int maxHealth;
     private final String name;
-
     private int currentHealth;
 
     private static List<Character> allCharacters = new ArrayList<>();
