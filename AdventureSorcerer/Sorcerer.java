@@ -13,7 +13,7 @@ public class Sorcerer extends Character implements Healer {
     }
 
     public void heal(Character c) {
-        if (c.currentHealth + this.getHealCapacity() <= this.getMaxHealth()) {
+        if (c.currentHealth + this.getHealCapacity() < this.getMaxHealth()) {
             c.currentHealth += this.getHealCapacity();
         }
     }
