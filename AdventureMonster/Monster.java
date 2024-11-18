@@ -4,7 +4,7 @@ public class Monster extends Character {
     }
 
     public String toString() {
-        if (this.getCurrentHealth() == 0) return this.getCurrentHealth() + " is a monster and is dead";
+        if (this.getCurrentHealth() == 0) return this.getName() + " is a monster and is dead";
         return String.format("%s is a monster with %d HP", this.getName(), this.getCurrentHealth());
     }
 }
