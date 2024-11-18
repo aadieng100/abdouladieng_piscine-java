@@ -6,7 +6,7 @@ import java.util.ArrayList;
 public class Character {
     private final int maxHealth;
     private final String name;
-    public int currentHealth;
+    private int currentHealth;
 
     private static List<Character> allCharacters = new ArrayList<>();
 
