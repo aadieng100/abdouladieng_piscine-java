@@ -68,4 +68,8 @@ public class Character {
         }
         return c1.currentHealth != 0 ? c1 : c2;
     }
+
+    public void heal(int amount) {
+        currentHealth = Math.min(maxHealth, currentHealth + amount);
+    }
 }
