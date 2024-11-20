@@ -13,8 +13,11 @@ public class Templar extends Character implements Healer, Tank {
     }
 
     public void heal(Character c) {
-        int amount = Math.min(healCapacity, this.getMaxHealth() - this.getCurrentHealth());
-        c.heal(amount);
+        int curHealth = c.getCurrentHealth() + healCapacity;
+        if (curHealth > c.getMaxHealth()) {
+            curHealth = c.getMaxHealth();
+        }
+        c.setCurrentHealth(curHealth);
     }
 
     public int getShield() {

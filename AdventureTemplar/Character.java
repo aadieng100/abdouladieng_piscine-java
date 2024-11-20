@@ -70,4 +70,8 @@ public class Character {
     public void heal(int amount) {
         currentHealth = Math.min(maxHealth, currentHealth + amount);
     }
+
+    public void setCurrentHealth(int health) {
+        this.currentHealth = health;
+    }
 }
