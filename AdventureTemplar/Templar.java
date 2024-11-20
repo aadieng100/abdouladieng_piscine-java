@@ -1,6 +1,6 @@
 public class Templar extends Character implements Healer, Tank {
-    final int healCapacity;
-    final int shield;
+    private final int healCapacity;
+    private final int shield;
 
     public Templar(String name, int maxHealth, int healCapacity, int shield) {
         super(name, maxHealth);
