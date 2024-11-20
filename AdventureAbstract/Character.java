@@ -1,7 +1,7 @@
 import java.util.List;
 import java.util.ArrayList;
 
-abstract class Character {
+public abstract class Character {
     private final int maxHealth;
     private final String name;
     private int currentHealth;
