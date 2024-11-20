@@ -73,7 +73,7 @@ public abstract class Character {
         currentHealth = Math.min(maxHealth, currentHealth + amount);
     }
 
-    public void setCurrentHealth(int health) {
+    protected void setCurrentHealth(int health) {
         this.currentHealth = health;
     }
 }
