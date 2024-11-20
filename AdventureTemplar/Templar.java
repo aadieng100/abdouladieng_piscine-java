@@ -1,5 +1,3 @@
-package AdventureTemplar;
-
 public class Templar extends Character implements Healer, Tank {
     final int healCapacity;
     final int shield;
@@ -24,7 +22,7 @@ public class Templar extends Character implements Healer, Tank {
     }
 
     public String toString() {
-        if (this.getCurrentHealth() == 0) return String.format("%s has been beaten, even with its %d shield. So bad, it could heal %d HP", getName(), getShield(), getHealCapacity());
+        if (this.getCurrentHealth() == 0) return String.format("%s has been beaten, even with its %d shield. So bad, it could heal %d HP.", getName(), getShield(), getHealCapacity());
         return String.format("%s is a strong Templar with %d HP. It can heal %d HP and has a shield of %d.", getName(), getCurrentHealth(), getHealCapacity(), getShield());
     }
 
