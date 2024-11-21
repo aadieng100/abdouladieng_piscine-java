@@ -11,13 +11,13 @@ public class ListSearchIndex {
         return list.indexOf(value);
     }
     public static List<Integer> findAllIndexes(List<Integer> list, Integer value) {
-        if (list.isEmpty()) return null;
         List<Integer> res = new ArrayList<>();
+        if (list.isEmpty()) return res;
         for (int i = 0; i < list.size(); i++) {
             if (list.get(i) == value) {
                 res.set(i, value);
             }
         }
-        return res == null ? null : res;
+        return res;
     }
 }
