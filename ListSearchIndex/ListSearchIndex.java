@@ -15,7 +15,7 @@ public class ListSearchIndex {
         if (list.isEmpty()) return res;
         for (int i = 0; i < list.size(); i++) {
             if (list.get(i).equals(value)) {
-                res.add(value);
+                res.add(i);
             }
         }
         return res;
