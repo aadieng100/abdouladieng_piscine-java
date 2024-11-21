@@ -6,11 +6,14 @@ import java.util.List;
 public class ListSearchIndex {
     public static Integer findLastIndex(List<Integer> list, Integer value) {
         if (list == null || list.isEmpty()) return null;
-        return list.lastIndexOf(value);
+        Integer i = list.lastIndexOf(value);
+        return i;
     }
     public static Integer findFirstIndex(List<Integer> list, Integer value) {
         if (list == null || list.isEmpty()) return null;
-        return list.indexOf(value);
+        System.out.println(list.indexOf(value));
+        Integer i = list.indexOf(value);
+        return i;
     }
     public static List<Integer> findAllIndexes(List<Integer> list, Integer value) {
         List<Integer> res = new ArrayList<>();
