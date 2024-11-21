@@ -7,6 +7,6 @@ public class SortList {
     }
 
     public static List<Integer> sortReverse(List<Integer> list) {
-        return list.reversed();
+        return sort(list).reversed();
     }
 }
