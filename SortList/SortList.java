@@ -1,18 +1,20 @@
 import java.util.List;
+import java.util.ArrayList;
 import java.util.Collections;
 
 public class SortList {
 
     public static List<Integer> sort(List<Integer> list) {
         if (list == null || list.isEmpty()) return list;
-        Collections.sort(list);
-        return list;
+        List<Integer> sortedList = new ArrayList<>(list);
+        Collections.sort(sortedList);
+        return sortedList;
     }
 
     public static List<Integer> sortReverse(List<Integer> list) {
         if (list == null || list.isEmpty()) return list;
-        Collections.sort(list);
-        Collections.reverse(list);
-        return list;
+        List<Integer> sortedList = sort(list);
+        Collections.reverse(sortedList);
+        return sortedList;
     }
 }
