@@ -1,39 +1,21 @@
-// package ListSearchIndex;
-
 import java.util.ArrayList;
 import java.util.List;
 
 public class ListSearchIndex {
     public static Integer findLastIndex(List<Integer> list, Integer value) {
-        if (list == null) {
-            return null;
-        }
-        for (int i = list.size() - 1; i >= 0; i--) {
-            if (list.get(i).equals(value)) {
-                return i;
-            }
-        }
-        return null;
+        if (list.isEmpty()) return null;
+        return list.lastIndexOf(value);
     }
-
     public static Integer findFirstIndex(List<Integer> list, Integer value) {
-        if (list == null) {
-            return null;
-        }
-        for (int i = 0; i < list.size(); i++) {
-            if (list.get(i).equals(value)) {
-                return i;
-            }
-        }
-        return null;
+        if (list.isEmpty()) return null;
+        return list.indexOf(value);
     }
-
     public static List<Integer> findAllIndexes(List<Integer> list, Integer value) {
         List<Integer> res = new ArrayList<>();
-        if (list == null || list.isEmpty()) return res;
+        if (list.isEmpty()) return null;
         for (int i = 0; i < list.size(); i++) {
             if (list.get(i) == value) {
-                res.set(i, value);
+                res.add(value);
             }
         }
         return res;
