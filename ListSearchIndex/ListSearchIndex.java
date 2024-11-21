@@ -18,6 +18,6 @@ public class ListSearchIndex {
                 res.set(i, value);
             }
         }
-        return res;
+        return res == null ? null : res;
     }
 }
