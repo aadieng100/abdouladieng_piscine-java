@@ -3,16 +3,16 @@ import java.util.List;
 
 public class ListSearchIndex {
     public static Integer findLastIndex(List<Integer> list, Integer value) {
-        if (list.isEmpty()) return null;
+        if (list == null || list.isEmpty()) return null;
         return list.lastIndexOf(value) == - 1 ? null : list.lastIndexOf(value);
     }
     public static Integer findFirstIndex(List<Integer> list, Integer value) {
-        if (list.isEmpty()) return null;
+        if (list == null || list.isEmpty()) return null;
         return list.indexOf(value) == - 1 ? null : list.indexOf(value);
     }
     public static List<Integer> findAllIndexes(List<Integer> list, Integer value) {
         List<Integer> res = new ArrayList<>();
-        if (list.isEmpty()) return res;
+        if (list == null || list.isEmpty()) return res;
         for (int i = 0; i < list.size(); i++) {
             if (list.get(i).equals(value)) {
                 res.add(i);
