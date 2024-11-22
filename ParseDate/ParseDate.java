@@ -7,6 +7,7 @@ import java.util.Locale;
 public class ParseDate {
 
     public static LocalDateTime parseIsoFormat(String stringDate) {
+        if (stringDate == null) return null;
         try {
             return LocalDateTime.parse(stringDate);
         }catch(DateTimeException e) {
@@ -15,6 +16,7 @@ public class ParseDate {
     }
 
     public static LocalDate parseFullTextFormat(String stringDate) {
+        if (stringDate == null) return null;
         DateTimeFormatter formatter = DateTimeFormatter.ofPattern("EEEE dd MMMM yyyy", Locale.FRENCH); 
         try {
             return LocalDate.parse(stringDate, formatter);
@@ -24,6 +26,7 @@ public class ParseDate {
     }
 
     public static LocalTime parseTimeFormat(String stringDate) {
+        if (stringDate == null) return null;
         DateTimeFormatter formatter = DateTimeFormatter.ofPattern("hh 'heures' B, mm 'minutes et' ss 'secondes'", Locale.FRANCE);
         try {
             return LocalTime.parse(stringDate, formatter);
