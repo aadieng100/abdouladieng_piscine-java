@@ -1,5 +1,4 @@
 import java.time.LocalDate.*;
-import java.time.LocalDateTime;
 import java.time.LocalTime.*;
 import java.time.format.DateTimeFormatter;
 import java.time.*;
@@ -25,7 +24,7 @@ public class ParseDate {
     }
 
     public static LocalTime parseTimeFormat(String stringDate) {
-        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("hh 'heures du soir,' mm 'minutes et' ss 'secondes'", Locale.FRENCH);
+        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("hh 'heures' B, mm 'minutes et' ss 'secondes'", Locale.FRANCE);
         try {
             return LocalTime.parse(stringDate, formatter);
         }catch (DateTimeException e) {
