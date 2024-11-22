@@ -20,7 +20,7 @@ public class FormatDate {
 
     public static String formatIso(LocalTime time) {
         if (time == null) return null;
-        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("HH:mm:ss.nnnnnnn");
+        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("HH:mm:ss");
         return time.format(formatter);
     }
 
